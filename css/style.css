@@ -1,0 +1,21 @@
+body{
+    background-color: rgb(68, 25, 223);
+}
+.rectangulo{
+    width: 600px;
+    height: 700px;
+    border: 5px solid black;
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;            
+
+    padding: 0 15px;
+    margin: 20px auto;
+    background-color: #60A1F7;
+}
+
+#gif{
+    width: 480px;
+    height: 500px;
+}
